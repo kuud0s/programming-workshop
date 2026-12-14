@@ -1,3 +1,5 @@
+# Галлямов Подорванов
+
 # Redis vs PostgreSQL Speed Test
 
 Небольшой бенчмарк на Go для сравнения скорости последовательных операций записи и чтения (`SET`/`GET` и `UPSERT`/`SELECT`) между **Redis** и **PostgreSQL**.
